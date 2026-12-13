@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://customgpter.github.io/myhabits/sitemap.xml
