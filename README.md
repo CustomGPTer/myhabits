@@ -10,7 +10,32 @@
 
 ## About MyHabits
 
-MyHabits is a free habit tracker for Android: ticks, counts, timers and quit habits, fair streaks with rest days and freezes, 120 ready-made habits, twelve 30-day journeys, stats, badges and widgets. No adverts, no account, no internet.
+MyHabits helps you build small daily habits, with streaks that allow rest days, 30-day journeys, reminders with buttons, statistics, badges and widgets. It cannot go online.
+
+### Habits
+
+- **Four kinds of habit:** A tick, a count such as eight glasses of water, a timer, and a quit habit that counts the days since you stopped.
+- **Any schedule:** Every day, chosen weekdays, a number of times a week, every few days, or set dates. A habit only shows when it is due.
+- **120 ready-made habits:** Eleven groups, from mornings and movement to money and home, with search.
+- **Twelve 30-day journeys:** Walk every day, sleep well, cut down on sugar, stop smoking and more, each building on days 8 and 22.
+
+### Streaks
+
+- **Streaks that are fair:** A planned rest day keeps a streak. Seven days in a row earns a freeze, and a holiday break pauses everything.
+- **Celebrations:** A burst on every tick, and confetti for milestones, perfect days, badges and levels. One setting turns them down.
+- **Levels and 38 badges:** Points for every habit and perfect day, and badges in six groups, bronze to the top tier.
+
+### Reminders
+
+- **Reminders with buttons:** Up to six a day for each habit, with Done, Snooze and Rest day buttons.
+- **A round-up, not a nag:** One evening notification lists what is left, and says nothing when nothing is.
+- **Three widgets:** Today's habits with ticks, today's ring, and one habit with its streak.
+
+### Your record
+
+- **Statistics:** This week against last, a month of rings, a heat-map, your best weekdays and a twelve-week trend.
+- **Notes and mood:** A note on any habit on any day, and an optional daily mood check-in.
+- **Backup you control:** One file to save and restore, a daily copy to a folder you pick, and a spreadsheet export.
 
 ## Download the MyHabits APK
 
